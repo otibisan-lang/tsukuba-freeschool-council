@@ -4,6 +4,10 @@ export type HistoryEntry = { date: string; items: HistorySegment[][] };
 // 新しい更新ほど先頭に追加してください(date は YYYY-MM-DD)
 // items の各要素は1行分。文字列と { text, href } を混ぜて、リンクにしたい部分だけ { text, href } にできます
 export const historyEntries: HistoryEntry[] = [
+  { date: "2026-12-15", items: [
+    ["たよりを1月号に更新"],
+    ["NIJINアカデミー茨城下妻校が協議会を退会"],
+  ] },
   { date: "2026-12-09", items: [
     ["内容に誤りがあったため修正しました。"],
   ] },
