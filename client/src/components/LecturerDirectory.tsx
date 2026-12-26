@@ -1,10 +1,10 @@
 import { useEffect, useState } from "react";
 import ImageViewer from "./ImageViewer";
 
-// 講師募集フォームの回答シートを「ファイル > 共有 > ウェブに公開」で
-// CSV形式で発行したURLを設定してください。
+// 回答スプレッドシートの「公開用」タブ(承認済みの人の、掲載する項目だけ)を「ファイル > 共有 > ウェブに公開」で
+// CSV形式で発行したURL。「フォームの回答 1」タブは、メールアドレス等の非公開情報を含むため、公開・指定しないこと。
 const SHEET_CSV_URL =
-  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRCUc_QBFpONYdqxJaxpQWS_qVBXy7l5_2Cy9qvqIRsQfLuU8NNs-wKDohz2sDsm-cQkEnzXimElWfL/pub?gid=1214685065&single=true&output=csv";
+  "https://docs.google.com/spreadsheets/d/e/2PACX-1vRCUc_QBFpONYdqxJaxpQWS_qVBXy7l5_2Cy9qvqIRsQfLuU8NNs-wKDohz2sDsm-cQkEnzXimElWfL/pub?gid=1996349246&single=true&output=csv";
 
 interface Lecturer {
   name: string;
